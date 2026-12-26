@@ -1,0 +1,2 @@
+# Autonomous-Industrial-Machine-Lubrication-Monitoring-and-Control-Device-Predictive-lubrication-
+Autonomous benchtop bearing lubrication &amp; monitoring device (ESP32 + Python). Uses vibration (RMS, kurtosis, crest factor, FFT), temp, current &amp; RPM to separate dry friction from mechanical damage, predict time-to-lubrication, and dispense calibrated doses with hardware safety interlocks. Includes simulator.
